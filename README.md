@@ -80,17 +80,15 @@ module.exports = {
 ## Usage
 
 ```bash
-npx react-native-splash-helper
-# or
-npx @sekizlipenguen/react-native-splash-helper generate-splash
+npx @sekizlipenguen/react-native-splash-helper
 ```
 
 Flags:
 
 ```bash
-npx react-native-splash-helper --android
-npx react-native-splash-helper --ios
-npx react-native-splash-helper --dry-run
+npx @sekizlipenguen/react-native-splash-helper --android
+npx @sekizlipenguen/react-native-splash-helper --ios
+npx @sekizlipenguen/react-native-splash-helper --dry-run
 ```
 
 React Native CLI command (via `package.json` `commands` export):

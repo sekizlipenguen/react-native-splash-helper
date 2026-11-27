@@ -69,7 +69,7 @@ if (!fs.existsSync(EXAMPLE)) {
 }
 
 section('EXAMPLE GENERATE');
-const gen = spawnSync('npx', ['react-native-splash-helper'], {
+const gen = spawnSync(process.execPath, [path.join(ROOT, 'bin/react-native-splash-helper')], {
   cwd: EXAMPLE,
   encoding: 'utf8',
   stdio: 'inherit',
